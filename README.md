@@ -1,8 +1,8 @@
 <div align="center">
 
-# Olá, eu sou Daniel Santos 👋
+# Olá, eu sou o Daniel 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00BFA6&center=true&vCenter=true&width=700&lines=Dados+%2B+Machine+Learning+%2B+Neg%C3%B3cios;Transformando+perguntas+em+insights;Explorando+ML+para+o+mercado+financeiro" alt="Dados, machine learning e negócios" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00BFA6&center=true&vCenter=true&width=700&lines=Dados+%7C+Machine+Learning+%7C+Eng.+de+Software;ML+Financeiro;Insights+%7C+Analytics+%7C+Business" alt="Dados | Machine Learning | Eng. de Software; ML Financeiro; Insights | Analytics | Business" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel%20Santos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel11967670293/)
 [![GitHub](https://img.shields.io/badge/GitHub-Daniels--S-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Daniels-S)
@@ -11,24 +11,47 @@
 
 ---
 
-### 🧭 Entre dados, engenharia e decisões
+### 🧭 Quem sou eu?
 
-Sou **estagiário de Dados e Analytics no Itaú Unibanco**, graduando em **Ciência de Dados no Mackenzie** e em **Engenharia Elétrica no IFSP**. Gosto de transformar dados em perguntas melhores, análises úteis e soluções para problemas reais.
+Sou **estagiário de Dados e Analytics no Itaú Unibanco**, graduando em **Ciência de Dados no Mackenzie** e em **Engenharia Elétrica no IFSP**.
 
-Meu interesse está na interseção entre **machine learning, analytics e mercado financeiro** — explorando desde a qualidade e o entendimento dos dados até a construção e a interpretação de modelos.
+Meu interesse está na interseção entre **machine learning, analytics e mercado financeiro**, explorando desde a qualidade e o entendimento dos dados até a construção e a interpretação de modelos.
 
-### 🛠️ Ferramentas que fazem parte da minha jornada
+### 🛠️ Stacks Principais
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" width="48" height="48" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="48" height="48" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter" width="48" height="48" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL e SQL" title="PostgreSQL e SQL" width="48" height="48" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" alt="R" title="R" width="48" height="48" /> &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" width="48" height="48" />
-</div>
+<p align="center"><strong>Dados & Programação</strong></p>
+<p align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" width="48" height="48" /> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="48" height="48" /> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" alt="R" title="R" width="48" height="48" /> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter" width="48" height="48" />
+</p>
 
-**Python · pandas · Jupyter · SQL / PostgreSQL · R · Git**
+<p align="center"><strong>AWS & Machine Learning</strong></p>
+<p align="center">
+<img src="https://sashee.github.io/aws-svg-icons/Architecture-Service-Icons_07302021/Arch_Analytics/Arch_48/Arch_Amazon-QuickSight_48.svg" alt="Amazon QuickSight" title="Amazon QuickSight" width="48" height="48" /> &nbsp;
+<img src="https://raw.githubusercontent.com/whchoi98/aws-diagrams/main/skills/aws-diagram-design/assets/aws-icons/service/Artificial-Intelligence/Arch_Amazon-SageMaker-AI_48.svg" alt="Amazon SageMaker" title="Amazon SageMaker" width="48" height="48" /> &nbsp;
+<img src="https://raw.githubusercontent.com/whchoi98/aws-diagrams/main/skills/aws-diagram-design/assets/aws-icons/service/Storage/Arch_Amazon-Simple-Storage-Service_48.svg" alt="Amazon S3" title="Amazon S3" width="48" height="48" /> &nbsp;
+<img src="https://raw.githubusercontent.com/whchoi98/aws-diagrams/main/skills/aws-diagram-design/assets/aws-icons/service/Analytics/Arch_AWS-Glue_48.svg" alt="AWS Glue Studio" title="AWS Glue Studio" width="48" height="48" /> &nbsp;
+<img src="https://raw.githubusercontent.com/whchoi98/aws-diagrams/main/skills/aws-diagram-design/assets/aws-icons/service/Analytics/Arch_Amazon-Athena_48.svg" alt="Amazon Athena" title="Amazon Athena" width="48" height="48" />
+</p>
+
+<p align="center"><strong>Bancos de Dados & Governança</strong></p>
+<p align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="48" height="48" /> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Microsoft SQL Server" title="Microsoft SQL Server" width="48" height="48" /> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dynamodb/dynamodb-original.svg" alt="Amazon DynamoDB" title="Amazon DynamoDB" width="48" height="48" /> &nbsp;
+<img src="https://atlan.com/images/brand/atlan-logo-blue.svg" alt="Atlan" title="Atlan" width="75" height="48" />
+</p>
+
+<p align="center"><strong>Desenvolvimento & Produtividade</strong></p>
+<p align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" width="48" height="48" /> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="Visual Studio Code" title="Visual Studio Code" width="48" height="48" /> &nbsp;
+<img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" alt="draw.io" title="draw.io" width="48" height="48" /> &nbsp;
+<img src="https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/logos/codex-color.svg" alt="Codex" title="Codex" width="48" height="48" /> &nbsp;
+<img src="https://raw.githubusercontent.com/DamoBird365/microsoft-cloud-icons/master/icons/power-platform/power-platform.svg" alt="Microsoft Power Platform" title="Microsoft Power Platform" width="48" height="48" />
+</p>
 
 ### 🔬 Projetos em destaque
 
@@ -58,8 +81,6 @@ Consultas em PostgreSQL para extrair métricas de qualidade de dados e apoiar a 
 
 <div align="center">
 
-**Dados contam histórias. Boas perguntas ajudam a encontrá-las.**
-
-Vamos trocar ideias? [Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/daniel11967670293/).
+[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/daniel11967670293/)
 
 </div>
