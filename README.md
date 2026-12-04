@@ -81,6 +81,8 @@ Consultas em PostgreSQL para extrair métricas de qualidade de dados e apoiar a 
 
 <div align="center">
 
-[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/daniel11967670293/)
+[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/daniel11967670293/)  
+
+[✉️ daniel.santos.contatogeral@gmail.com](mailto:daniel.santos.contatogeral@gmail.com)
 
 </div>
