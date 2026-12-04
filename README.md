@@ -80,6 +80,8 @@ Consultas em PostgreSQL para extrair métricas de qualidade de dados e apoiar a 
 
 Projeto de aprendizado aplicado a risco de crédito: análise exploratória e evolução em direção à modelagem preditiva e à explicabilidade. **Em desenvolvimento.**
 
+🚧 **PROJ.TCC** — em desenvolvimento
+
 <div align="center">
 
 [Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/daniel11967670293/)  
