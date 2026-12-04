@@ -80,7 +80,9 @@ Consultas em PostgreSQL para extrair métricas de qualidade de dados e apoiar a 
 
 Projeto de aprendizado aplicado a risco de crédito: análise exploratória e evolução em direção à modelagem preditiva e à explicabilidade. **Em desenvolvimento.**
 
-🚧 **PROJ.TCC** — em desenvolvimento
+**🚧 PROJ.TCC — Revisão inteligente de plantas elétricas**
+
+Projeto de TCC que propõe um assistente para analisar plantas elétricas residenciais com visão computacional, OCR e regras baseadas na ABNT NBR 5410. A solução visa destacar possíveis não conformidades, sugerir correções e gerar relatórios rastreáveis para revisão por profissional habilitado. **Em desenvolvimento.**
 
 <div align="center">
 
