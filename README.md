@@ -61,6 +61,8 @@ Meu interesse está na interseção entre **machine learning, analytics e mercad
 
 **[☀️ Projeto Aplicado IV - Mackenzie](https://github.com/Daniels-S/projeto-aplicado-iv-energia-solar)**
 
+Time-series forecasting of distributed solar generation growth in Brazil with ANEEL open data (Data Science, Mackenzie).
+
 </td>
 <td width="50%" valign="top">
 
