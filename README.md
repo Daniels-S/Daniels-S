@@ -59,6 +59,8 @@ Meu interesse está na interseção entre **machine learning, analytics e mercad
 <tr>
 <td width="50%" valign="top">
 
+**[☀️ Projeto Aplicado IV - Mackenzie](https://github.com/Daniels-S/projeto-aplicado-iv-energia-solar)**
+
 </td>
 <td width="50%" valign="top">
 
