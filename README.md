@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00BFA6&center=true&vCenter=true&width=700&lines=Dados+%7C+Machine+Learning+%7C+Eng.+de+Software;ML+Financeiro;Insights+%7C+Analytics+%7C+Business" alt="Dados | Machine Learning | Eng. de Software; ML Financeiro; Insights | Analytics | Business" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel%20Santos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel11967670293/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel11967670293/) [![DANIEL SANTOS.pdf](https://img.shields.io/badge/DANIEL%20SANTOS.pdf-0A66C2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/Daniels-S/Daniels-S/raw/refs/heads/main/Daniel%20Santos.pdf)
 [![GitHub](https://img.shields.io/badge/GitHub-Daniels--S-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Daniels-S)
 
 </div>
