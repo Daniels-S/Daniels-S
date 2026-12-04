@@ -59,10 +59,6 @@ Meu interesse está na interseção entre **machine learning, analytics e mercad
 <tr>
 <td width="50%" valign="top">
 
-**[🏦 Credit Risk ML Platform](https://github.com/Daniels-S/credit-risk-ml-platform)**
-
-Projeto de aprendizado aplicado a risco de crédito: análise exploratória e evolução em direção à modelagem preditiva e à explicabilidade. **Em desenvolvimento.**
-
 </td>
 <td width="50%" valign="top">
 
@@ -76,8 +72,9 @@ Consultas em PostgreSQL para extrair métricas de qualidade de dados e apoiar a 
 
 ### 🌱 No radar
 
-📊 **Análise exploratória e qualidade de dados** &nbsp; · &nbsp; 🤖 **Machine learning interpretável**  
-🏦 **Risco de crédito e finanças** &nbsp; · &nbsp; 📈 **Indicadores econômicos e séries temporais**
+**[🏦 Credit Risk ML Platform](https://github.com/Daniels-S/credit-risk-ml-platform)**
+
+Projeto de aprendizado aplicado a risco de crédito: análise exploratória e evolução em direção à modelagem preditiva e à explicabilidade. **Em desenvolvimento.**
 
 <div align="center">
 
